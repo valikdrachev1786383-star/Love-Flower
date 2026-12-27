@@ -1,4 +1,4 @@
-[27.12.2026 18:26] ChatGPT | Nano Banana | Seedance: <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
@@ -165,7 +165,7 @@
       color: #d9a5b1;
       font-size: 15px;
       letter-spacing: 0.12em;
-[27.12.2026 18:26] ChatGPT | Nano Banana | Seedance:       opacity: 0;
+      opacity: 0;
       animation: appear 1s 1.5s forwards;
     }
 
@@ -307,7 +307,7 @@
 
           <filter id="softShadow" x="-40%" y="-40%" width="180%" height="180%">
             <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
-[27.12.2026 18:26] ChatGPT | Nano Banana | Seedance:             <feOffset dy="8"/>
+            <feOffset dy="8"/>
             <feComponentTransfer>
               <feFuncA type="linear" slope=".35"/>
             </feComponentTransfer>
@@ -398,7 +398,7 @@
             <use class="petal outer-petal" href="#petalShape"
                  transform="translate(365 318) rotate(32) scale(1.22 1.03)"
                  fill="url(#outerRed)" stroke="#7d1235" stroke-width="3"/>
-[27.12.2026 18:26] ChatGPT | Nano Banana | Seedance:             <use class="petal outer-petal" href="#petalShape"
+                 <use class="petal outer-petal" href="#petalShape"
                  transform="translate(365 318) rotate(92) scale(1.22 1.03)"
                  fill="url(#outerRed)" stroke="#7d1235" stroke-width="3"/>
             <use class="petal outer-petal" href="#petalShape"
